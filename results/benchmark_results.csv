@@ -1,0 +1,381 @@
+structure,operation,n,trial,time_us
+DynamicArrayList,Insert (total),100,1,3.921
+DynamicArrayList,Search (per op),100,1,0.366
+DynamicArrayList,Delete (per op),100,1,0.487
+DynamicArrayList,Traverse (total),100,1,7.319
+CustomLinkedList,Insert (total),100,1,3.710
+CustomLinkedList,Search (per op),100,1,0.335
+CustomLinkedList,Delete (per op),100,1,0.461
+CustomLinkedList,Traverse (total),100,1,0.448
+TripHashTable,Insert (total),100,1,14.509
+TripHashTable,Search (per op),100,1,0.214
+TripHashTable,Delete (per op),100,1,0.286
+TripHashTable,Traverse (total),100,1,10.524
+StationPriorityQueue,Insert (total),100,1,9.827
+StationPriorityQueue,Search (per op),100,1,0.467
+StationPriorityQueue,Delete (per op),100,1,2.365
+StationPriorityQueue,Traverse (total),100,1,0.418
+StationPriorityQueue,ExtractMax (per op),100,1,0.575
+StationFifoQueue,Enqueue (total),100,1,4.382
+StationFifoQueue,Dequeue (per op),100,1,0.165
+DynamicArrayList,Insert (total),100,2,1.627
+DynamicArrayList,Search (per op),100,2,0.193
+DynamicArrayList,Delete (per op),100,2,0.434
+DynamicArrayList,Traverse (total),100,2,4.095
+CustomLinkedList,Insert (total),100,2,3.125
+CustomLinkedList,Search (per op),100,2,0.180
+CustomLinkedList,Delete (per op),100,2,0.427
+CustomLinkedList,Traverse (total),100,2,0.909
+TripHashTable,Insert (total),100,2,9.773
+TripHashTable,Search (per op),100,2,0.022
+TripHashTable,Delete (per op),100,2,0.128
+TripHashTable,Traverse (total),100,2,6.496
+StationPriorityQueue,Insert (total),100,2,30.686
+StationPriorityQueue,Search (per op),100,2,0.821
+StationPriorityQueue,Delete (per op),100,2,2.158
+StationPriorityQueue,Traverse (total),100,2,0.602
+StationPriorityQueue,ExtractMax (per op),100,2,0.338
+StationFifoQueue,Enqueue (total),100,2,3.272
+StationFifoQueue,Dequeue (per op),100,2,0.013
+DynamicArrayList,Insert (total),100,3,1.621
+DynamicArrayList,Search (per op),100,3,0.168
+DynamicArrayList,Delete (per op),100,3,0.403
+DynamicArrayList,Traverse (total),100,3,4.500
+CustomLinkedList,Insert (total),100,3,3.772
+CustomLinkedList,Search (per op),100,3,0.155
+CustomLinkedList,Delete (per op),100,3,0.314
+CustomLinkedList,Traverse (total),100,3,0.732
+TripHashTable,Insert (total),100,3,10.032
+TripHashTable,Search (per op),100,3,0.017
+TripHashTable,Delete (per op),100,3,0.223
+TripHashTable,Traverse (total),100,3,9.022
+StationPriorityQueue,Insert (total),100,3,5.925
+StationPriorityQueue,Search (per op),100,3,1.584
+StationPriorityQueue,Delete (per op),100,3,2.264
+StationPriorityQueue,Traverse (total),100,3,0.572
+StationPriorityQueue,ExtractMax (per op),100,3,0.328
+StationFifoQueue,Enqueue (total),100,3,2.788
+StationFifoQueue,Dequeue (per op),100,3,0.014
+DynamicArrayList,Insert (total),100,4,1.746
+DynamicArrayList,Search (per op),100,4,0.184
+DynamicArrayList,Delete (per op),100,4,0.481
+DynamicArrayList,Traverse (total),100,4,3.388
+CustomLinkedList,Insert (total),100,4,2.116
+CustomLinkedList,Search (per op),100,4,0.173
+CustomLinkedList,Delete (per op),100,4,0.381
+CustomLinkedList,Traverse (total),100,4,0.934
+TripHashTable,Insert (total),100,4,6.523
+TripHashTable,Search (per op),100,4,0.019
+TripHashTable,Delete (per op),100,4,1.993
+TripHashTable,Traverse (total),100,4,7.396
+StationPriorityQueue,Insert (total),100,4,6.091
+StationPriorityQueue,Search (per op),100,4,0.434
+StationPriorityQueue,Delete (per op),100,4,0.583
+StationPriorityQueue,Traverse (total),100,4,0.513
+StationPriorityQueue,ExtractMax (per op),100,4,0.314
+StationFifoQueue,Enqueue (total),100,4,1.501
+StationFifoQueue,Dequeue (per op),100,4,0.012
+DynamicArrayList,Insert (total),100,5,1.415
+DynamicArrayList,Search (per op),100,5,0.177
+DynamicArrayList,Delete (per op),100,5,1.611
+DynamicArrayList,Traverse (total),100,5,4.397
+CustomLinkedList,Insert (total),100,5,2.800
+CustomLinkedList,Search (per op),100,5,0.168
+CustomLinkedList,Delete (per op),100,5,0.809
+CustomLinkedList,Traverse (total),100,5,0.762
+TripHashTable,Insert (total),100,5,8.332
+TripHashTable,Search (per op),100,5,0.020
+TripHashTable,Delete (per op),100,5,0.030
+TripHashTable,Traverse (total),100,5,6.958
+StationPriorityQueue,Insert (total),100,5,5.910
+StationPriorityQueue,Search (per op),100,5,0.462
+StationPriorityQueue,Delete (per op),100,5,0.586
+StationPriorityQueue,Traverse (total),100,5,0.477
+StationPriorityQueue,ExtractMax (per op),100,5,0.360
+StationFifoQueue,Enqueue (total),100,5,3.197
+StationFifoQueue,Dequeue (per op),100,5,0.014
+DynamicArrayList,Insert (total),1000,1,9.309
+DynamicArrayList,Search (per op),1000,1,0.546
+DynamicArrayList,Delete (per op),1000,1,1.302
+DynamicArrayList,Traverse (total),1000,1,22.203
+CustomLinkedList,Insert (total),1000,1,23.926
+CustomLinkedList,Search (per op),1000,1,0.892
+CustomLinkedList,Delete (per op),1000,1,0.953
+CustomLinkedList,Traverse (total),1000,1,6.609
+TripHashTable,Insert (total),1000,1,53.944
+TripHashTable,Search (per op),1000,1,0.012
+TripHashTable,Delete (per op),1000,1,0.016
+TripHashTable,Traverse (total),1000,1,42.399
+StationPriorityQueue,Insert (total),1000,1,58.008
+StationPriorityQueue,Search (per op),1000,1,6.331
+StationPriorityQueue,Delete (per op),1000,1,6.749
+StationPriorityQueue,Traverse (total),1000,1,4.642
+StationPriorityQueue,ExtractMax (per op),1000,1,0.533
+StationFifoQueue,Enqueue (total),1000,1,16.712
+StationFifoQueue,Dequeue (per op),1000,1,0.007
+DynamicArrayList,Insert (total),1000,2,9.183
+DynamicArrayList,Search (per op),1000,2,0.582
+DynamicArrayList,Delete (per op),1000,2,0.540
+DynamicArrayList,Traverse (total),1000,2,24.156
+CustomLinkedList,Insert (total),1000,2,23.890
+CustomLinkedList,Search (per op),1000,2,1.039
+CustomLinkedList,Delete (per op),1000,2,0.884
+CustomLinkedList,Traverse (total),1000,2,7.131
+TripHashTable,Insert (total),1000,2,50.781
+TripHashTable,Search (per op),1000,2,0.012
+TripHashTable,Delete (per op),1000,2,0.015
+TripHashTable,Traverse (total),1000,2,23.480
+StationPriorityQueue,Insert (total),1000,2,57.720
+StationPriorityQueue,Search (per op),1000,2,2.285
+StationPriorityQueue,Delete (per op),1000,2,6.797
+StationPriorityQueue,Traverse (total),1000,2,4.308
+StationPriorityQueue,ExtractMax (per op),1000,2,0.579
+StationFifoQueue,Enqueue (total),1000,2,11.068
+StationFifoQueue,Dequeue (per op),1000,2,0.007
+DynamicArrayList,Insert (total),1000,3,7.851
+DynamicArrayList,Search (per op),1000,3,0.515
+DynamicArrayList,Delete (per op),1000,3,0.504
+DynamicArrayList,Traverse (total),1000,3,27.252
+CustomLinkedList,Insert (total),1000,3,17.274
+CustomLinkedList,Search (per op),1000,3,0.872
+CustomLinkedList,Delete (per op),1000,3,0.812
+CustomLinkedList,Traverse (total),1000,3,6.779
+TripHashTable,Insert (total),1000,3,45.601
+TripHashTable,Search (per op),1000,3,0.010
+TripHashTable,Delete (per op),1000,3,0.013
+TripHashTable,Traverse (total),1000,3,47.584
+StationPriorityQueue,Insert (total),1000,3,56.692
+StationPriorityQueue,Search (per op),1000,3,2.896
+StationPriorityQueue,Delete (per op),1000,3,6.200
+StationPriorityQueue,Traverse (total),1000,3,4.156
+StationPriorityQueue,ExtractMax (per op),1000,3,0.539
+StationFifoQueue,Enqueue (total),1000,3,18.355
+StationFifoQueue,Dequeue (per op),1000,3,0.008
+DynamicArrayList,Insert (total),1000,4,8.869
+DynamicArrayList,Search (per op),1000,4,0.562
+DynamicArrayList,Delete (per op),1000,4,0.550
+DynamicArrayList,Traverse (total),1000,4,24.274
+CustomLinkedList,Insert (total),1000,4,54.474
+CustomLinkedList,Search (per op),1000,4,0.963
+CustomLinkedList,Delete (per op),1000,4,1.222
+CustomLinkedList,Traverse (total),1000,4,7.092
+TripHashTable,Insert (total),1000,4,71.188
+TripHashTable,Search (per op),1000,4,0.011
+TripHashTable,Delete (per op),1000,4,0.015
+TripHashTable,Traverse (total),1000,4,33.481
+StationPriorityQueue,Insert (total),1000,4,56.279
+StationPriorityQueue,Search (per op),1000,4,2.942
+StationPriorityQueue,Delete (per op),1000,4,6.990
+StationPriorityQueue,Traverse (total),1000,4,4.600
+StationPriorityQueue,ExtractMax (per op),1000,4,0.559
+StationFifoQueue,Enqueue (total),1000,4,18.235
+StationFifoQueue,Dequeue (per op),1000,4,0.009
+DynamicArrayList,Insert (total),1000,5,7.195
+DynamicArrayList,Search (per op),1000,5,0.497
+DynamicArrayList,Delete (per op),1000,5,0.494
+DynamicArrayList,Traverse (total),1000,5,25.303
+CustomLinkedList,Insert (total),1000,5,20.994
+CustomLinkedList,Search (per op),1000,5,0.852
+CustomLinkedList,Delete (per op),1000,5,1.301
+CustomLinkedList,Traverse (total),1000,5,9.188
+TripHashTable,Insert (total),1000,5,57.013
+TripHashTable,Search (per op),1000,5,0.011
+TripHashTable,Delete (per op),1000,5,0.014
+TripHashTable,Traverse (total),1000,5,14.621
+StationPriorityQueue,Insert (total),1000,5,56.008
+StationPriorityQueue,Search (per op),1000,5,2.325
+StationPriorityQueue,Delete (per op),1000,5,6.532
+StationPriorityQueue,Traverse (total),1000,5,4.620
+StationPriorityQueue,ExtractMax (per op),1000,5,0.534
+StationFifoQueue,Enqueue (total),1000,5,16.345
+StationFifoQueue,Dequeue (per op),1000,5,0.007
+DynamicArrayList,Insert (total),5000,1,35.026
+DynamicArrayList,Search (per op),5000,1,2.715
+DynamicArrayList,Delete (per op),5000,1,2.493
+DynamicArrayList,Traverse (total),5000,1,121.259
+CustomLinkedList,Insert (total),5000,1,127.296
+CustomLinkedList,Search (per op),5000,1,4.971
+CustomLinkedList,Delete (per op),5000,1,4.049
+CustomLinkedList,Traverse (total),5000,1,85.939
+TripHashTable,Insert (total),5000,1,276.342
+TripHashTable,Search (per op),5000,1,0.018
+TripHashTable,Delete (per op),5000,1,0.015
+TripHashTable,Traverse (total),5000,1,113.015
+StationPriorityQueue,Insert (total),5000,1,295.284
+StationPriorityQueue,Search (per op),5000,1,14.954
+StationPriorityQueue,Delete (per op),5000,1,40.080
+StationPriorityQueue,Traverse (total),5000,1,27.083
+StationPriorityQueue,ExtractMax (per op),5000,1,0.726
+StationFifoQueue,Enqueue (total),5000,1,58.174
+StationFifoQueue,Dequeue (per op),5000,1,0.007
+DynamicArrayList,Insert (total),5000,2,34.449
+DynamicArrayList,Search (per op),5000,2,3.281
+DynamicArrayList,Delete (per op),5000,2,2.521
+DynamicArrayList,Traverse (total),5000,2,133.718
+CustomLinkedList,Insert (total),5000,2,51.227
+CustomLinkedList,Search (per op),5000,2,6.544
+CustomLinkedList,Delete (per op),5000,2,4.191
+CustomLinkedList,Traverse (total),5000,2,54.000
+TripHashTable,Insert (total),5000,2,411.860
+TripHashTable,Search (per op),5000,2,0.017
+TripHashTable,Delete (per op),5000,2,0.015
+TripHashTable,Traverse (total),5000,2,101.183
+StationPriorityQueue,Insert (total),5000,2,349.572
+StationPriorityQueue,Search (per op),5000,2,15.826
+StationPriorityQueue,Delete (per op),5000,2,39.278
+StationPriorityQueue,Traverse (total),5000,2,30.148
+StationPriorityQueue,ExtractMax (per op),5000,2,0.665
+StationFifoQueue,Enqueue (total),5000,2,57.433
+StationFifoQueue,Dequeue (per op),5000,2,0.006
+DynamicArrayList,Insert (total),5000,3,34.958
+DynamicArrayList,Search (per op),5000,3,3.495
+DynamicArrayList,Delete (per op),5000,3,5.268
+DynamicArrayList,Traverse (total),5000,3,185.178
+CustomLinkedList,Insert (total),5000,3,101.150
+CustomLinkedList,Search (per op),5000,3,7.844
+CustomLinkedList,Delete (per op),5000,3,4.501
+CustomLinkedList,Traverse (total),5000,3,48.759
+TripHashTable,Insert (total),5000,3,409.898
+TripHashTable,Search (per op),5000,3,0.022
+TripHashTable,Delete (per op),5000,3,0.015
+TripHashTable,Traverse (total),5000,3,93.364
+StationPriorityQueue,Insert (total),5000,3,383.105
+StationPriorityQueue,Search (per op),5000,3,13.642
+StationPriorityQueue,Delete (per op),5000,3,15.572
+StationPriorityQueue,Traverse (total),5000,3,29.974
+StationPriorityQueue,ExtractMax (per op),5000,3,0.622
+StationFifoQueue,Enqueue (total),5000,3,73.794
+StationFifoQueue,Dequeue (per op),5000,3,0.008
+DynamicArrayList,Insert (total),5000,4,50.050
+DynamicArrayList,Search (per op),5000,4,4.344
+DynamicArrayList,Delete (per op),5000,4,2.830
+DynamicArrayList,Traverse (total),5000,4,144.516
+CustomLinkedList,Insert (total),5000,4,39.309
+CustomLinkedList,Search (per op),5000,4,5.504
+CustomLinkedList,Delete (per op),5000,4,5.768
+CustomLinkedList,Traverse (total),5000,4,67.459
+TripHashTable,Insert (total),5000,4,450.180
+TripHashTable,Search (per op),5000,4,0.017
+TripHashTable,Delete (per op),5000,4,0.014
+TripHashTable,Traverse (total),5000,4,79.420
+StationPriorityQueue,Insert (total),5000,4,265.778
+StationPriorityQueue,Search (per op),5000,4,9.032
+StationPriorityQueue,Delete (per op),5000,4,8.478
+StationPriorityQueue,Traverse (total),5000,4,15.044
+StationPriorityQueue,ExtractMax (per op),5000,4,0.513
+StationFifoQueue,Enqueue (total),5000,4,50.944
+StationFifoQueue,Dequeue (per op),5000,4,0.006
+DynamicArrayList,Insert (total),5000,5,24.515
+DynamicArrayList,Search (per op),5000,5,1.798
+DynamicArrayList,Delete (per op),5000,5,1.745
+DynamicArrayList,Traverse (total),5000,5,130.250
+CustomLinkedList,Insert (total),5000,5,31.329
+CustomLinkedList,Search (per op),5000,5,3.893
+CustomLinkedList,Delete (per op),5000,5,3.439
+CustomLinkedList,Traverse (total),5000,5,24.460
+TripHashTable,Insert (total),5000,5,173.826
+TripHashTable,Search (per op),5000,5,0.007
+TripHashTable,Delete (per op),5000,5,0.010
+TripHashTable,Traverse (total),5000,5,39.853
+StationPriorityQueue,Insert (total),5000,5,359.066
+StationPriorityQueue,Search (per op),5000,5,9.176
+StationPriorityQueue,Delete (per op),5000,5,8.890
+StationPriorityQueue,Traverse (total),5000,5,16.581
+StationPriorityQueue,ExtractMax (per op),5000,5,0.546
+StationFifoQueue,Enqueue (total),5000,5,49.918
+StationFifoQueue,Dequeue (per op),5000,5,0.006
+DynamicArrayList,Insert (total),10000,1,46.633
+DynamicArrayList,Search (per op),10000,1,4.294
+DynamicArrayList,Delete (per op),10000,1,3.396
+DynamicArrayList,Traverse (total),10000,1,174.473
+CustomLinkedList,Insert (total),10000,1,55.036
+CustomLinkedList,Search (per op),10000,1,8.070
+CustomLinkedList,Delete (per op),10000,1,6.707
+CustomLinkedList,Traverse (total),10000,1,106.470
+TripHashTable,Insert (total),10000,1,439.769
+TripHashTable,Search (per op),10000,1,0.015
+TripHashTable,Delete (per op),10000,1,0.009
+TripHashTable,Traverse (total),10000,1,171.986
+StationPriorityQueue,Insert (total),10000,1,588.023
+StationPriorityQueue,Search (per op),10000,1,17.937
+StationPriorityQueue,Delete (per op),10000,1,16.012
+StationPriorityQueue,Traverse (total),10000,1,28.695
+StationPriorityQueue,ExtractMax (per op),10000,1,0.728
+StationFifoQueue,Enqueue (total),10000,1,101.224
+StationFifoQueue,Dequeue (per op),10000,1,0.008
+DynamicArrayList,Insert (total),10000,2,43.178
+DynamicArrayList,Search (per op),10000,2,4.125
+DynamicArrayList,Delete (per op),10000,2,5.169
+DynamicArrayList,Traverse (total),10000,2,121.141
+CustomLinkedList,Insert (total),10000,2,65.392
+CustomLinkedList,Search (per op),10000,2,11.240
+CustomLinkedList,Delete (per op),10000,2,9.904
+CustomLinkedList,Traverse (total),10000,2,138.735
+TripHashTable,Insert (total),10000,2,670.413
+TripHashTable,Search (per op),10000,2,0.050
+TripHashTable,Delete (per op),10000,2,0.014
+TripHashTable,Traverse (total),10000,2,330.218
+StationPriorityQueue,Insert (total),10000,2,639.430
+StationPriorityQueue,Search (per op),10000,2,28.331
+StationPriorityQueue,Delete (per op),10000,2,22.969
+StationPriorityQueue,Traverse (total),10000,2,54.016
+StationPriorityQueue,ExtractMax (per op),10000,2,0.646
+StationFifoQueue,Enqueue (total),10000,2,127.024
+StationFifoQueue,Dequeue (per op),10000,2,0.018
+DynamicArrayList,Insert (total),10000,3,85.646
+DynamicArrayList,Search (per op),10000,3,5.412
+DynamicArrayList,Delete (per op),10000,3,5.023
+DynamicArrayList,Traverse (total),10000,3,124.113
+CustomLinkedList,Insert (total),10000,3,130.984
+CustomLinkedList,Search (per op),10000,3,11.957
+CustomLinkedList,Delete (per op),10000,3,8.662
+CustomLinkedList,Traverse (total),10000,3,130.325
+TripHashTable,Insert (total),10000,3,960.032
+TripHashTable,Search (per op),10000,3,0.034
+TripHashTable,Delete (per op),10000,3,0.015
+TripHashTable,Traverse (total),10000,3,357.131
+StationPriorityQueue,Insert (total),10000,3,565.949
+StationPriorityQueue,Search (per op),10000,3,26.050
+StationPriorityQueue,Delete (per op),10000,3,21.074
+StationPriorityQueue,Traverse (total),10000,3,57.785
+StationPriorityQueue,ExtractMax (per op),10000,3,0.640
+StationFifoQueue,Enqueue (total),10000,3,116.262
+StationFifoQueue,Dequeue (per op),10000,3,0.010
+DynamicArrayList,Insert (total),10000,4,58.389
+DynamicArrayList,Search (per op),10000,4,4.592
+DynamicArrayList,Delete (per op),10000,4,5.696
+DynamicArrayList,Traverse (total),10000,4,85.216
+CustomLinkedList,Insert (total),10000,4,80.864
+CustomLinkedList,Search (per op),10000,4,11.244
+CustomLinkedList,Delete (per op),10000,4,7.509
+CustomLinkedList,Traverse (total),10000,4,113.181
+TripHashTable,Insert (total),10000,4,876.947
+TripHashTable,Search (per op),10000,4,0.035
+TripHashTable,Delete (per op),10000,4,0.014
+TripHashTable,Traverse (total),10000,4,371.132
+StationPriorityQueue,Insert (total),10000,4,631.674
+StationPriorityQueue,Search (per op),10000,4,24.883
+StationPriorityQueue,Delete (per op),10000,4,17.109
+StationPriorityQueue,Traverse (total),10000,4,5.885
+StationPriorityQueue,ExtractMax (per op),10000,4,0.700
+StationFifoQueue,Enqueue (total),10000,4,158.709
+StationFifoQueue,Dequeue (per op),10000,4,0.042
+DynamicArrayList,Insert (total),10000,5,43.329
+DynamicArrayList,Search (per op),10000,5,3.601
+DynamicArrayList,Delete (per op),10000,5,3.406
+DynamicArrayList,Traverse (total),10000,5,47.373
+CustomLinkedList,Insert (total),10000,5,116.114
+CustomLinkedList,Search (per op),10000,5,8.792
+CustomLinkedList,Delete (per op),10000,5,6.791
+CustomLinkedList,Traverse (total),10000,5,67.283
+TripHashTable,Insert (total),10000,5,541.213
+TripHashTable,Search (per op),10000,5,0.019
+TripHashTable,Delete (per op),10000,5,0.010
+TripHashTable,Traverse (total),10000,5,218.187
+StationPriorityQueue,Insert (total),10000,5,566.930
+StationPriorityQueue,Search (per op),10000,5,16.120
+StationPriorityQueue,Delete (per op),10000,5,14.459
+StationPriorityQueue,Traverse (total),10000,5,29.901
+StationPriorityQueue,ExtractMax (per op),10000,5,0.551
+StationFifoQueue,Enqueue (total),10000,5,85.729
+StationFifoQueue,Dequeue (per op),10000,5,0.005
