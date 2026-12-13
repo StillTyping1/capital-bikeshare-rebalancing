@@ -34,7 +34,13 @@ We used the first 10,000 valid trips, which covered 602 stations. 3,598 rows wer
 
 The hash table stayed under 0.1 µs at every size. The other structures got slower as the data grew because they have to scan for the item.
 
-![Search time by structure](results/search_chart.png)
+```mermaid
+xychart-beta
+    title "Search time per lookup at 10,000 records (microseconds)"
+    x-axis ["Hash table", "Array list", "Linked list", "Heap"]
+    y-axis "Microseconds" 0 --> 25
+    bar [0.03, 4.40, 10.26, 22.66]
+```
 
 **Dispatch:** we marked the top 10% of stations by priority score (60 stations) as urgent. The priority queue reached all 60 in the first 60 stops. FIFO reached only 4 of them in that time, and its average urgent station was served around stop 301, compared with 30.5 for the priority queue.
 
